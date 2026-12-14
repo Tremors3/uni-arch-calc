@@ -1,4 +1,4 @@
-## [LINK FIGURA](07-prova-scritta-11-febbraio-2020.png)
+![[04a-prova-scritta-11-febbraio-2020.png]]
 
 #### QUESITO
 

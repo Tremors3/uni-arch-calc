@@ -1,5 +1,5 @@
 
-#### [LINK FIGURA](11a-prova-scritta-09-giugno-2021.png)
+![[06a-prova-scritta-09-giugno-2021.png]]
 
 #### QUESITO
 

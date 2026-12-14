@@ -1,4 +1,4 @@
-#### [LINK FIGURA](05a-prova-scritta-14-giugno-2022.png)
+![[02a-prova-scritta-14-giugno-2022.png]]
 
 #### QUESITO
 

@@ -1,7 +1,7 @@
 
 Scrivi una funzione assembly Risc-V che calcoli il fattoriale:
 
-!5 = 120 = 1 * 2 * 3 * 4 * 5
+$$!5 = 120 = 1 * 2 * 3 * 4 * 5$$
 
 Sequenziale
 

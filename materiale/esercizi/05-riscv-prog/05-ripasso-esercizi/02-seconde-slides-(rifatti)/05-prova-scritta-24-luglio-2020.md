@@ -1,7 +1,7 @@
 
 #### QUESITO
 
-Assumendo che ci sia un array int arr[6] = {3, 1, 4, 1, 5, 9} il cui primo elemento risiede all’indirizzo 0xBFFFFF00, e che questo indirizzo sia memorizzato nel registro s0:
+Assumendo che ci sia un array `int arr[6] = {3, 1, 4, 1, 5, 9}` il cui primo elemento risiede all’indirizzo 0xBFFFFF00, e che questo indirizzo sia memorizzato nel registro s0:
 
 - b) Scrivere un pezzo di codice assembly che effettui l’operazione:
     `arr[1] = arr[0] + arr[2]`

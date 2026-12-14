@@ -1,5 +1,5 @@
 
-#### [LINK FIGURA](12a-prova-scritta-19-gennaio-2024.png)
+![[07a-prova-scritta-19-gennaio-2024.png]]
 
 #### QUESITO
 

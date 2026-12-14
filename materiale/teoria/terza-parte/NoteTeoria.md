@@ -1,5 +1,5 @@
 
-## `Differenza architetturale tra CISC (Complex) e RISC (Reduced Instruction Set Computer)`
+## Differenza architetturale tra CISC (Complex) e RISC (Reduced Instruction Set Computer)
 
 La differenza principale sta nel:
 
@@ -35,7 +35,7 @@ La differenza principale sta nel:
 
 ---
 
-## `Percorso Critico e Frequenza di Clock nel Datapath Risc-V`
+## Percorso Critico e Frequenza di Clock nel Datapath Risc-V
 
 Nel corso dell'apprendimento delle reti logiche, le abbiamo sempre considerate **istantanee**: fornendo degli input, si ottenevano immediatamente gli output. In realtà, i circuiti fisici non sono istantanei, poiché **il segnale elettrico impiega un tempo finito per propagarsi**. Questo introduce **ritardi di propagazione** che devono essere gestiti con attenzione nel progetto di una CPU.
 
@@ -85,7 +85,7 @@ Ad esempio, dopo un primo periodo di "riempimento" della pipeline, possiamo aver
 
 ---
 
-## `Structural Hazard`
+## Structural Hazard
 
 Nel **datapath pipelined**, più istruzioni sono in esecuzione contemporaneamente, ciascuna in una fase diversa. Tuttavia, possono verificarsi conflitti quando **due fasi diverse richiedono lo stesso componente hardware nello stesso ciclo di clock**. Questo tipo di conflitto prende il nome di **hazard strutturale**.
 
@@ -141,7 +141,7 @@ Questa **soluzione ibrida** rappresenta un compromesso efficace tra i due modell
 
 ---
 
-## `Data Hazard`
+## Data Hazard
 
 ### Contare i cicli di esecuzione in un programma RISC-V pipelined
 
@@ -203,7 +203,7 @@ Per calcolare con precisione il **numero di cicli di clock necessari all'esecuzi
 
 ---
 
-## `Control Hazard`
+## Control Hazard
 
 ### Cos'è un Control Hazard?
 
@@ -285,7 +285,7 @@ In questo approccio ibrido, il **predittore dinamico utilizza inizialmente i dat
 
 ---
 
-## `Dynamic Branch Prediction`
+## Dynamic Branch Prediction
 
 Nelle pipeline **profonde** o **superscalari**, il costo di una branch sbagliata diventa significativo. Per ridurre il numero di stall e migliorare le prestazioni, si usa la **predizione dinamica**.
 
@@ -333,7 +333,7 @@ Anche se la predizione è corretta, bisogna comunque **calcolare l'indirizzo di 
 
 ---
 
-## `Exceptions and Interrupts`
+## Exceptions and Interrupts
 
 Gli **eventi inattesi** che alterano il normale flusso di esecuzione sono gestiti attraverso due meccanismi simili ma distinti:
 
@@ -447,7 +447,7 @@ add x1, x2, x1    ; errore in fase EX
 
 ---
 
-## `Exceptions Continue`
+## Exceptions Continue
 
 ### Multiple Exceptions in Pipeline
 

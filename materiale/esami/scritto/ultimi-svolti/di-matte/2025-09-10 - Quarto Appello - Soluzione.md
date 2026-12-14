@@ -155,12 +155,11 @@ Si consideri una cache che usa 8 bit per il campo offset e 8 bit per il campo in
 - d) Come cambia la miss rate se lo stesso codice è eseguito su una cache fully associative?
 
 #### Risoluzione
-
 - a) Calcolo dimensione delle cache:
-    - $ \text{Line size} = 2^{\text{offset}} = 2^8 = 256 \text{ bytes} $
-    - $ \text{Line numb.} = 2^{\text{index}} = 2^8 = 256 \text{ lines} $
-    - $ \text{Direct Mapped Size} = 256 \text{ lines} \times 256 \text{ bytes} = \mathbf{64} \textbf{ KB} $
-    - $ \text{4-way Set Associative Size} = 256 \text{ lines} \times 256 \text{ bytes} \times 4 \text{ ways} = 64 \text{ KB} \times 4 \text{ ways} = \mathbf{256} \textbf{ KB} $
+    - $\text{Line size} = 2^{\text{offset}} = 2^8 = 256 \text{ bytes}$
+    - $\text{Line numb.} = 2^{\text{index}} = 2^8 = 256 \text{ lines}$
+    - $\text{Direct Mapped Size} = 256 \text{ lines} \times 256 \text{ bytes} = \mathbf{64} \textbf{ KB}$
+    - $\text{4-way Set Associative Size} = 256 \text{ lines} \times 256 \text{ bytes} \times 4 \text{ ways} = 64 \text{ KB} \times 4 \text{ ways} = \mathbf{256} \textbf{ KB}$
 
 - b) La tipologia di cache che risulta essere più grande è la **4-way set associative** (ben 4 volte più grande della DM).
     
@@ -185,9 +184,9 @@ Si consideri una cache che usa 8 bit per il campo offset e 8 bit per il campo in
 
     - La seconda istruzione invece accede ogni volta a un indirizzo diverso (spostandosi di 256 byte a ogni iterazione), quindi accede a un blocco di cache diverso. Nei primi accessi si verificheranno cold misses. Successivamente, quando la cache si riempie, si inizieranno a verificare conflict misses.
 
-    - Su ogni coppia di accessi, uno sarà un hit e l’altro un miss, portando ad un 50% di cache miss.
+	- Su ogni coppia di accessi, uno sarà un hit e l’altro un miss, portando ad un 50% di cache miss.
 
-- d) Su una cache fully associative sufficientemente grande, la miss rate scenderebbe a 0%, poiché tutte le linee utilizzate possono essere mantenute senza conflitti.
+	- d) Su una cache fully associative sufficientemente grande, la miss rate scenderebbe a 0%, poiché tutte le linee utilizzate possono essere mantenute senza conflitti.
 
 ---
 
@@ -285,7 +284,7 @@ Si consideri il programma dell'esercizio 4 su una pipeline RISC-V:
         - 2°-9° predizione $\rightarrow$ Tutte Hit;
         - 10° predizione $\rightarrow$ Miss.
 
-    $$ \text{Miss Pred. Rate} = \frac{\text{Misses}}{\text{Total Predictions}} = \frac{1}{10} = 10\% $$
+    $$\text{Miss Pred. Rate} = \frac{\text{Misses}}{\text{Total Predictions}} = \frac{1}{10} = 10\%$$
 
 - b) Aggiunta di NOP al programma:
 
@@ -410,14 +409,14 @@ Tabelle di Karnaugh
 
     - Tabella per $S_{1,s_1=0}$:
 
-        | $\mathbf{s_0}$, a \ b, c   | 0 0 | 0 1 | 1 1 | 1 0 |
+        | $\mathbf{s_0}$, a \ b, c  | 0 0 | 0 1 | 1 1 | 1 0 |
         |:--------------------------:|:---:|:---:|:---:|:---:|
         | 0 0                        |  0  |  0  |  0  |  0  |
         | 0 1                        |  0  |  0  |  0  |  0  |
         | 1 1                        |  1  |  0  |  0  |  0  |
         | 1 0                        |  0  |  0  |  0  |  1  |
 
-        $ S_{1,s_1=0} = (s_0 \cdot a \cdot \bar{b} \cdot \bar{c}) + (s_0 \cdot \bar{a} \cdot b \cdot \bar{c}) $
+        $S_{1,s_1=0} = (s_0 \cdot a \cdot \bar{b} \cdot \bar{c}) + (s_0 \cdot \bar{a} \cdot b \cdot \bar{c})$
 
     - Tabella per $S_{0,s_1=0}$:
 
@@ -428,7 +427,7 @@ Tabelle di Karnaugh
         | 1 1                        |  1  |  0  |  0  |  0  |
         | 1 0                        |  0  |  0  |  0  |  1  |
 
-        $ S_{0,s_1=0} = (\bar{s_0} \cdot \bar{a} \cdot \bar{b} \cdot \bar{c}) + (\bar{s_0} \cdot a \cdot b \cdot \bar{c}) + (s_0 \cdot a \cdot \bar{b} \cdot \bar{c}) + (s_0 \cdot \bar{a} \cdot b \cdot \bar{c}) $
+        $S_{0,s_1=0} = (\bar{s_0} \cdot \bar{a} \cdot \bar{b} \cdot \bar{c}) + (\bar{s_0} \cdot a \cdot b \cdot \bar{c}) + (s_0 \cdot a \cdot \bar{b} \cdot \bar{c}) + (s_0 \cdot \bar{a} \cdot b \cdot \bar{c})$
 
 
     - Tabella per $Z_{s_1=0}$:
@@ -440,7 +439,7 @@ Tabelle di Karnaugh
         | 1 1                        |  0  |  0  |  0  |  0  |
         | 1 0                        |  0  |  0  |  0  |  0  |
 
-        $ Z_{s_1=0} = 0 $
+        $Z_{s_1=0} = 0$
 
 - Tabelle per $s_1$ settato a uno ($s_1 = 1$)
 
@@ -453,7 +452,7 @@ Tabelle di Karnaugh
         | 1 1                        |  0  |  0  |  0  |  0  |
         | 1 0                        |  0  |  0  |  0  |  0  |
 
-        $S_{1,s_1=1} = 0 $
+        $S_{1,s_1=1} = 0$
 
     - Tabella per $S_{0,s_1=1}$:
 
@@ -464,7 +463,7 @@ Tabelle di Karnaugh
         | 1 1                        |  0  |  0  |  0  |  0  |
         | 1 0                        |  0  |  0  |  0  |  0  |
 
-        $S_{0,s_1=1} = 0 $
+        $S_{0,s_1=1} = 0$
 
     - Tabella per $Z_{s_1=1}$:
 
@@ -475,7 +474,7 @@ Tabelle di Karnaugh
         | 1 1                        |  0  |  0  |  1  |  0  |
         | 1 0                        |  0  |  1  |  0  |  0  |
 
-        $Z_{s_1=1} = (\bar{a} \cdot \bar{b} \cdot c) + (a \cdot b \cdot c) $
+        $Z_{s_1=1} = (\bar{a} \cdot \bar{b} \cdot c) + (a \cdot b \cdot c)$
 
 Notiamo che per ogni variabile di uscita della rete, cioè $S_1$, $S_2$ e $Z$, sono state ricavate due espressioni distinte, corrispondenti ai due casi del valore della variabile più significativa dello stato attuale, $s_1$.
 

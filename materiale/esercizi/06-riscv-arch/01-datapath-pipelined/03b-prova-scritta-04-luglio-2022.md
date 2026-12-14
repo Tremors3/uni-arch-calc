@@ -1,5 +1,5 @@
 
-#### [LINK FIGURA](06a-prova-scritta-4-luglio-2022.png)
+![[03a-prova-scritta-04-luglio-2022.png]]
 
 #### QUESITO
 

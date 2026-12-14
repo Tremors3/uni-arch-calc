@@ -1,7 +1,7 @@
 
 #### QUESITO
 
-Assumendo che ci sia un array int arr[6] = {3, 1, 4, 1, 5, 9} il cui primo 
+Assumendo che ci sia un array `int arr[6] = {3, 1, 4, 1, 5, 9}` il cui primo 
 elemento risiede all’indirizzo 0xBFFFFF00, e che questo indirizzo sia 
 memorizzato nel registro s0:
 
@@ -37,7 +37,7 @@ loop: slti t1, t0, 6    // (t0 < 6) ? t1 = 1 : t1 = 0
 end:
 ```
 
-Si esce dal ciclo quando t1 == 0. Considerando che t1 è uguale a zero quando
+Si esce dal ciclo quando `t1 == 0`. Considerando che t1 è uguale a zero quando
 t0 diventa uguale o maggiore di 6. t0 viene incrementato di 1 ad ogni iterazione.
 
 **Lo stralcio di codice Rimpiazza ciscun elemento dell'array con il proprio negato.**
